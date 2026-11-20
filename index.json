@@ -5,8 +5,15 @@
       "name": "yt-dlp",
       "repo": "JMThomas00/yaap-ytdlp",
       "kind": "source",
-      "services": ["YouTube", "YouTube Music", "SoundCloud"],
-      "needs": ["yt-dlp", "ffmpeg"],
+      "services": [
+        "YouTube",
+        "YouTube Music",
+        "SoundCloud"
+      ],
+      "needs": [
+        "yt-dlp",
+        "ffmpeg"
+      ],
       "description": "Find songs on YouTube Music, YouTube or SoundCloud and play them on the station like your own."
     },
     {
@@ -14,9 +21,10 @@
       "name": "Spotify",
       "repo": "JMThomas00/yaap-spotify",
       "kind": "player",
-      "services": ["Spotify"],
-      "coming": true,
-      "description": "Your Spotify (Premium) on a Connect device, with the DJ between songs."
+      "services": [
+        "Spotify"
+      ],
+      "description": "Your Spotify (Premium) in the library browser and requests; songs play in the Spotify app, with the DJ between them. Needs your own (free) Spotify developer app."
     }
   ]
 }

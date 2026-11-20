@@ -6,6 +6,6 @@ The list YAAP Radio's **Settings → Plugins** shows: `index.json`. Each plugin 
 | Plugin | Kind | What |
 |---|---|---|
 | [yt-dlp](https://github.com/JMThomas00/yaap-ytdlp) | source | YouTube Music, YouTube, SoundCloud |
-| Spotify (coming) | player | your Spotify on a Connect device |
+| [Spotify](https://github.com/JMThomas00/yaap-spotify) | player | your Spotify (Premium), played in the Spotify app |
 
 Writing one: see `PROTOCOL.md` and the `sdk` package in the yaap repo.
