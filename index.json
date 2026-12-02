@@ -14,7 +14,7 @@
         "yt-dlp",
         "ffmpeg"
       ],
-      "description": "Find songs on YouTube Music, YouTube or SoundCloud and play them on the station like your own."
+      "description": "YouTube Music, YouTube and SoundCloud as tabs in the library browser, with pages like Spotify's (search in sections, artists, albums, playlists, channels); songs play on the station like your own."
     },
     {
       "id": "spotify",
