@@ -1,4 +1,5 @@
 {
+  "schema": 1,
   "plugins": [
     {
       "id": "ytdlp",
@@ -14,6 +15,8 @@
         "yt-dlp",
         "ffmpeg"
       ],
+      "author": "JMThomas00",
+      "license": "MIT",
       "description": "YouTube Music, YouTube and SoundCloud as tabs in the library browser, with pages like Spotify's (search in sections, artists, albums, playlists, channels); songs play on the station like your own."
     },
     {
@@ -24,6 +27,8 @@
       "services": [
         "Spotify"
       ],
+      "author": "JMThomas00",
+      "license": "MIT",
       "description": "Your Spotify (Premium) in the library browser and requests; songs play in the Spotify app, with the DJ between them. Needs your own (free) Spotify developer app."
     }
   ]
